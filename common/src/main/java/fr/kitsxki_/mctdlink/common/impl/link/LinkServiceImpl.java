@@ -118,7 +118,7 @@ public final class LinkServiceImpl implements LinkService {
             }
 
             if(linkedEntry != null)
-                return new LinkResult.AlreadyLinked(linkedEntry.getMinecraftName());
+                return new LinkResult.AlreadyLinked(linkedEntry.getDiscordName());
 
             final @NotNull MongoCollection<Document> tempCodes = this.database.getCollection(TEMPORARY_CODES_COLLECTION);
             final @Nullable Document jsonTempCode = tempCodes.find(new Document(TEMP_CODE_KEY, code)).first();

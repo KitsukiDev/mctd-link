@@ -98,6 +98,3 @@ Le développement s'est arrêté avant la fin. Ce qui fonctionne et ce qui manqu
 - Le module `paper` n'embarque pas de `config.json` : le plugin échoue au démarrage tant que ce fichier n'est pas ajouté à ses ressources.
 - Les codes temporaires n'expirent pas et ne sont pas supprimés après utilisation.
 - Pas de commande pour délier un compte, ni de tests automatisés.
-
-**Défaut connu**
-- Quand un joueur déjà lié saisit un code, `LinkService#linkPlayer` passe son pseudo Minecraft à `LinkResult.AlreadyLinked`, dont le message annonce un compte Discord.
