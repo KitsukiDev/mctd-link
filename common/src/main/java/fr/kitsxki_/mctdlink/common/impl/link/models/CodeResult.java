@@ -46,9 +46,9 @@ public class CodeResult {
 
     public static final class AlreadyLinked extends CodeResult {
 
-        public AlreadyLinked(final @NotNull String discordAccount) {
+        public AlreadyLinked(final @NotNull String minecraftAccount) {
             super("Already linked", event -> {
-                event.getHook().sendMessage(String.format("Your account is already linked to the %s Discord account!", discordAccount)).queue();
+                event.getHook().sendMessage(String.format("Your account is already linked to the %s Minecraft account!", minecraftAccount)).queue();
             });
         }
     }

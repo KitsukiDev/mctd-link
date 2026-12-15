@@ -1,5 +1,5 @@
-# Created by https://www.toptal.com/developers/gitignore/api/java,gradle,intellij+all
-# Edit at https://www.toptal.com/developers/gitignore?templates=java,gradle,intellij+all
+# Created by https://www.toptal.com/developers/gitignore/api/intellij+all,visualstudiocode,gradle,java
+# Edit at https://www.toptal.com/developers/gitignore?templates=intellij+all,visualstudiocode,gradle,java
 
 ### Intellij+all ###
 # Covers JetBrains IDEs: IntelliJ, RubyMine, PhpStorm, AppCode, PyCharm, CLion, Android Studio, WebStorm and Rider
@@ -115,6 +115,25 @@ fabric.properties
 hs_err_pid*
 replay_pid*
 
+### VisualStudioCode ###
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+# Local History for Visual Studio Code
+.history/
+
+# Built Visual Studio Code Extensions
+*.vsix
+
+### VisualStudioCode Patch ###
+# Ignore all local history of files
+.history
+.ionide
+
 ### Gradle ###
 .gradle
 **/build/
@@ -142,4 +161,4 @@ gradle-app.setting
 # Java heap dump
 *.hprof
 
-# End of https://www.toptal.com/developers/gitignore/api/java,gradle,intellij+all
+# End of https://www.toptal.com/developers/gitignore/api/intellij+all,visualstudiocode,gradle,java

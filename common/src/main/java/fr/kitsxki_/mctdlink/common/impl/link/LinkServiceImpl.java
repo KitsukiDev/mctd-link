@@ -29,7 +29,7 @@ public final class LinkServiceImpl implements LinkService {
      * Collections keys
      */
     @NotNull
-    public static final String LINKED_PLAYERS_COLLECTION = "linked_layers";
+    public static final String LINKED_PLAYERS_COLLECTION = "linked_players";
     @NotNull
     public static final String TEMPORARY_CODES_COLLECTION = "temp_codes";
 

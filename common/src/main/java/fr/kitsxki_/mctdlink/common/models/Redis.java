@@ -38,7 +38,7 @@ public class Redis {
         if(credentials.getUsername() != null)
             serverConfig.setUsername(credentials.getUsername());
         if(credentials.getPassword() != null)
-            serverConfig.setUsername(credentials.getPassword());
+            serverConfig.setPassword(credentials.getPassword());
         serverConfig.setDatabase(credentials.getDatabase());
 
         this.config = config;
