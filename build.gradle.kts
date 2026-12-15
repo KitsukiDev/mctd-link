@@ -25,6 +25,7 @@ subprojects {
     }
 
     tasks.shadowJar {
+        duplicatesStrategy = DuplicatesStrategy.INCLUDE
         mergeServiceFiles()
     }
 }
